@@ -1,7 +1,14 @@
-# Mars Terrain Segmation
+# Mars Terrain Segmentation
 
-For this challenge we were given **2615** 64x128 grayscale images of Mars terrain, with pixels categorized in 5 classes.
+For this challenge we were given **2615** 64x128 grayscale images of Mars terrain, with pixels categorized in 5 classes, each representing a different type of terrain.
+This is a semantic segmentation problem, where the goal is to assign the correct class label to each mask pixel.
 
+The dataset consists of segmented images from Mars terrain. Each image is paired with a mask representing the class of each pixel:
+- 0: Background
+- 1: Soil
+- 2: Bedrock
+- 3: Sand
+- 4: Big Rock
 <img width="627" height="321" alt="image" src="https://github.com/user-attachments/assets/932cb97b-5c34-4ab7-a31d-094efea84e74" />
 
 
