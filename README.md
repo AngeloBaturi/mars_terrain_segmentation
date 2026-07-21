@@ -24,9 +24,10 @@ Our best result on the test set was obtained with a 4 blocks and 2 stacks U-Net 
 
 A better explanation of the work we did can be found in the [report.pdf](report.pdf)
 
-The code for the data analysis can be found [here](DataAnalysis.ipynb)
-The code for the U-Net model can be found [here](Unet.ipynb)
-The code for the Dual U-Net model can be found [here](DualUnet.ipynb)
+## Notebooks Organization
+-The code for the data analysis can be found [here](DataAnalysis.ipynb)
+-The code for the U-Net model can be found [here](Unet.ipynb)
+-The code for the Dual U-Net model can be found [here](DualUnet.ipynb)
 
 ## Team Members
 
